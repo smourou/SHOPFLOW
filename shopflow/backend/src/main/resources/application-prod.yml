@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shopflow
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:shopflow}
+    password: ${DB_PASSWORD:shopflow}
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+logging:
+  level:
+    com.shopflow: INFO

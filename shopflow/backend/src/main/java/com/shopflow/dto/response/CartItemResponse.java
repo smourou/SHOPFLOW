@@ -1,0 +1,20 @@
+package com.shopflow.dto.response;
+
+import lombok.Data;
+
+import java.math.BigDecimal;
+
+@Data
+public class CartItemResponse {
+    private Long id;
+    private Long productId;
+    private String productName;
+    private String productImage;
+    private Long variantId;
+    private String variantAttribute;
+    private String variantValue;
+    private Integer quantity;
+    private BigDecimal unitPrice;
+    private BigDecimal lineTotal;
+    private Integer availableStock;
+}
